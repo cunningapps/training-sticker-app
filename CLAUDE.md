@@ -13,8 +13,9 @@ A sticker-reward app for a toddler (age 3) during potty training. After a succes
 - No build step and no dependencies. Plain files: `index.html` (the whole app), `icon.png`, `manifest.json`, `sw.js` (offline cache, network-first).
 
 ## How the app works
-- Home screen: big picture buttons for Safari, Arctic, Desert, Tropical Island, Jungle and Riga (Freedom Monument, in autumn), in two rows of three (three rows of two in portrait).
+- Home screen: big picture buttons for Safari, Arctic, Desert, Tropical Island, Jungle, Riga (Freedom Monument, in autumn) and Lake Como, in rows of 3 + 3 + 1 (rows of two in portrait).
 - In a scene, a grown-up holds the star (top right). Hold 2s and release: a pick-1-of-3 sticker chooser, drawn from that scene's stickers. Hold 5s and release: the "Clear this scene?" menu.
+- Lake Como (`math:true` in `SCENES`) is different: the child taps the star and solves an addition problem, then gets the same chooser. Both numbers are 1-9 and answers go up to `MAX_SUM` (10; set it to 18 for harder sums). A wrong answer just wiggles. Holding 5s still opens the clear menu.
 - Stickers can be dragged anywhere, and are saved in localStorage (key `sticker-scenes-v1`) as `{n, x, y}` with x/y as fractions of the screen. Don't change the key or the format, or saved stickers will be lost.
 - The house button (top left) goes back to the home screen.
 
